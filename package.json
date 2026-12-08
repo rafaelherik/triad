@@ -1,0 +1,30 @@
+{
+  "name": "triad-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A shared architecture knowledge server for agents",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/*.test.ts"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "CONTEXT.md",
+    "skills"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.19.4",
+    "typescript": "^5.9.3"
+  }
+}
